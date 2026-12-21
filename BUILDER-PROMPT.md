@@ -22,8 +22,9 @@ One file, `books/NN-<book>.md`, containing:
      govern the story operating inside the narration as its
      moral physics — named where they bite, never pasted on as
      footnotes;
-   - length enough to be a story (target 1,500–3,000 words at
-     full build; a pilot may run shorter per story but never
+   - length enough to be a story (target **750–1,500 words
+     per story** — halved at Robert's correction, Dec 21,
+     2026, from the plan's original 1,500–3,000; never down
      to summary).
 3. **The Ledger** (appendix) — the tier map for the book; the
    sin-ledger rows the stories actually used (act → NNT rank);
