@@ -141,3 +141,20 @@ padding and glosses, no events, mappings, or kept
 disagreements — and no further number-driven trimming is
 done on it. Production from Mark forward writes condensed
 in the first place.
+
+## Method ruling (Dec 21, 2026)
+
+**Robert (main chat, Dec 21, 2026 ~07:02 EST, verbatim):
+"rewrite from primitives to be as short as possible
+without losing most important stuff"** — the retelling's
+production method, refining the condensation rule: stories
+are written FROM the primitives (bible2's reductions are
+the source each story derives from) at maximal
+condensation — as short as possible while keeping the most
+important material. "Most important" = events/order, the
+primitive mappings, kept disagreements and silences, core
+apparatus; what condenses out is the less-important
+remainder, not only padding. This is a stronger cut than
+the condensation refinement and governs where the two
+differ. Applies from Mark forward; Matthew stands (built
+from the reductions, its trims already condensation cuts).
