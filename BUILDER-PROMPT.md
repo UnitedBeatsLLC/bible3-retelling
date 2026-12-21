@@ -28,7 +28,13 @@ One file, `books/NN-<book>.md`, containing:
      stories up to ~750–1,500 words**. Major = a discourse,
      a hinge event, or a book's structural turn; the split
      for each book is recorded in CONCEPT.md. Never down to
-     summary at either tier.
+     summary at either tier. CONDENSATION governs over the
+     numbers (Robert, Dec 21, 2026: "however dont make them
+     too short, just condense them as much as possible
+     without losing too much"): the bands are the outer
+     envelope, not a floor; cut sprawl and padding only —
+     events, order, primitive mappings, kept disagreements
+     and silences, and Ledger substance all survive.
 3. **The Ledger** (appendix) — the tier map for the book; the
    sin-ledger rows the stories actually used (act → NNT rank);
    the commandment feeds the stories drew on (verified against

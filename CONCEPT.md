@@ -122,3 +122,22 @@ turn; otherwise MINOR. Matthew's split, as built:
 Matthew as re-banded: 14,179 words. The classification rule
 above governs the remaining 65 books; each book's split is
 stated in its production report.
+
+## Condensation refinement (Dec 21, 2026)
+
+**Robert (main chat, Dec 21, 2026 ~07:02 EST, verbatim):
+"however dont make them too short, just condense them as
+much as possible without losing too much"** — the governing
+principle is CONDENSATION, not a length target: cut sprawl,
+repetition, and padding as far as they go; a story lands at
+whatever length full condensation gives it. The tiered
+bands above are the outer envelope, NOT a floor to force
+text down to. Nothing load-bearing is cut to hit a number:
+source events and order, the primitive mappings, kept
+disagreements and silences, and the Ledger's substance all
+survive condensation. Matthew's re-banded text stands as
+this principle's product — its trims removed expansion
+padding and glosses, no events, mappings, or kept
+disagreements — and no further number-driven trimming is
+done on it. Production from Mark forward writes condensed
+in the first place.
