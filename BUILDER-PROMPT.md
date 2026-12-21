@@ -22,10 +22,13 @@ One file, `books/NN-<book>.md`, containing:
      govern the story operating inside the narration as its
      moral physics — named where they bite, never pasted on as
      footnotes;
-   - length enough to be a story (target **750–1,500 words
-     per story** — halved at Robert's correction, Dec 21,
-     2026, from the plan's original 1,500–3,000; never down
-     to summary).
+   - length by tier (Robert's ruling, Dec 21, 2026: "Tiered
+     — minor stories ~400–800, major stories up to the
+     halved band"): **minor stories ~400–800 words; major
+     stories up to ~750–1,500 words**. Major = a discourse,
+     a hinge event, or a book's structural turn; the split
+     for each book is recorded in CONCEPT.md. Never down to
+     summary at either tier.
 3. **The Ledger** (appendix) — the tier map for the book; the
    sin-ledger rows the stories actually used (act → NNT rank);
    the commandment feeds the stories drew on (verified against

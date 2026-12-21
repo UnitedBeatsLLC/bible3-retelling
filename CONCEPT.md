@@ -87,3 +87,38 @@ original full length (a full-length expansion was briefly
 built and reported before the correction crossed with it —
 preserved in git history at `8e49bf17`; the standing text is
 the halved-band setting).
+
+## Tiered length ruling (Dec 21, 2026) — supersedes the flat band
+
+**Robert (main chat, Dec 21, 2026 ~06:59 EST, verbatim):
+"Tiered — minor stories ~400–800, major stories up to the
+halved band"** — the retelling's length rule is now TIERED:
+**minor stories ~400–800 words; major stories up to the
+halved band (~750–1,500 words)**. This supersedes the flat
+halved band of the length correction above. Everything else
+about the approved form stands.
+
+**Major/minor classification — the lane's determination,
+recorded here per the ruling.** A story is MAJOR when it
+carries a discourse, a hinge event (calling, confession,
+transfiguration, entry, passion), or a book's structural
+turn; otherwise MINOR. Matthew's split, as built:
+
+- MAJOR (9): The Voice by the River (baptism + testing);
+  The Hillside Sessions (Sermon I); The Doctor Who Touched
+  (miracle cycle); Four Soils (Beelzebul + parables
+  discourse); The Rock Gets the Keys (confession,
+  transfiguration, community discourse); The Borrowed Truck
+  and the Tables (entry, temple, controversies); The Night
+  the Grid Failed (Olivet discourse); The Flask, the Table,
+  and the Garden (anointing, supper, Gethsemane); The
+  Mountain at Dawn (trials, cross, resurrection — 1,521
+  words, at the band's edge).
+- MINOR (8): Forty-Two Names; The Visitors and the Governor;
+  Two Ledgers; Sent Out with Nothing; The Question from the
+  Cell; Bread on the Ridge, and the Woman Who Argued; The
+  Man Who Kept Everything; The Audit.
+
+Matthew as re-banded: 14,179 words. The classification rule
+above governs the remaining 65 books; each book's split is
+stated in its production report.

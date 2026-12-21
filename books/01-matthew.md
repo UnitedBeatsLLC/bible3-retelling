@@ -2,8 +2,9 @@
 
 **The Holiest Bible 3: The Modernized Retelling · Book 1 of 66 ·
 Pilot built Dec 21, 2026 under the plan Robert approved the
-same day; set to the halved story length (roughly 750–1,500
-words per story) at his correction of the same day.**
+same day; set to the tiered story length at his rulings of the
+same day (minor stories ~400–800 words; major stories up
+to ~750–1,500).**
 
 What this is: Matthew's stories, retold. The events, order,
 and structure are the source's — carried on bible2's
@@ -648,30 +649,6 @@ it is re-offered in the first person, by the one the cell's
 question was about. The book does not record John's reply. It
 records that the invitation outlived the prison.
 
-
-The woes and the invitation must be read as one unit, because
-the book printed them as one breath — and the juxtaposition
-is the doctrine. The same mouth that measured Capernaum
-against Sodom offered the yoke in the next paragraph; the
-judgment and the rest are not two moods but one voice at two
-distances. The thanksgiving explains the acoustics:
-revelation in this kingdom is routed away from the credentialed
-and toward the little children — *hidden from the wise and
-understanding, revealed to infants* — which is why the
-catalogue sent back to the cell contained no argument John
-could grade, only events he could check. The herald's crisis
-was, in the apparatus's terms, a tier dispute: he had
-prophesied from the scroll and the deeds arrived in a lower
-register than the prophecy's volume. The answer re-ranked
-nothing. It simply pointed: the blind see — Isaiah's words,
-in the present tense, in any town in Galilee — and left the
-blessedness conditional on not stumbling at the form. John
-had preached the fire, and the fire was indeed coming. But
-first the mercy, and the mercy was the credential. The book
-does not record whether the herald accepted it. It records
-that he was beheaded still asking the best question in the
-Gospel, which may be the most honest portrait of faith the
-New Testament allows itself.
 ## 9. Four Soils (Matt 12:1–13:58)
 
 *Primitives: Actor — Action — State. The controversy reaches
@@ -817,30 +794,6 @@ thousand followed, on the far shore's side — seven loaves,
 seven baskets — the doubling itself kept as data: two feedings,
 two numbers, two regions, one compassion.
 
-
-The Canaanite woman's exchange is the book's second
-astonishment, and the retelling follows the reduction in
-refusing to launder it. The silence is in the text. The fence
-is in the text, spoken aloud in her hearing. The hard
-sentence about the children's bread is in the text. What is
-also in the text is the outcome: the woman treats the
-sentence not as a wall but as a table — if there is a table,
-there are crumbs; if there are crumbs, they fall; and the
-crumbs of this table outfeed the feasts of every other house
-in the world. Her argument is the book's own economics turned
-back on its author, and it wins, and the commendation she
-draws is the strongest faith-verdict in the Gospel, twin to
-the centurion's. The two of them bracket the ministry like
-gateposts: a Roman officer and a Canaanite mother, the
-occupier and the ancient enemy, the book's exhibits A and B
-for what faith looks like — while the sons of the kingdom,
-in the same chapters, are plotting, auditing, and taking
-offense. The feedings frame her story with the same lesson
-at scale: five thousand on the Jewish side, four thousand on
-the Gentile side, compassion the stated engine both times,
-the baskets counted both times. The table was always going
-to be big enough. The argument was only ever about the
-seating chart, and the outsiders kept winning it.
 ## 11. The Rock Gets the Keys (Matt 16:1–18:35)
 
 *Primitives: Actor — Relation — Rename — Forgive. The hinge:
@@ -991,32 +944,6 @@ shift's meeting about it, and the owner who will not apologize
 for keeping both promises — the one in the contract, and the
 one in his character.
 
-
-The rich young man's audit is the Sermon's treasure doctrine
-with a face, and its tragedy is precisely its sincerity: he
-is not a hypocrite, not a custodian, not a plotter — he is a
-compliant man who kept the auditable commandments and sensed,
-correctly, that something was still lacking, and had the
-honesty to ask what. The answer named the one un-auditable
-thing: the portfolio itself, the possessions that possessed
-him, priced not in currency but in following — *sell, give,
-come* — the three verbs in ascending order of cost. His
-sorrow is the book's most respectful portrait of a refusal:
-he believed the audit and could not pay it, and went away
-grieving rather than arguing, which puts him ahead of most
-of the book's winners. The disciples' astonishment is the
-old ledger speaking — wealth as blessing's receipt — and the
-camel saying breaks the receipt in half: the needle's eye
-does not negotiate. What remains is the Gospel's economic
-constant, stated by the king as physics: *with man this is
-impossible, but with God all things are possible* — the
-sentence that will shortly be applied to a tomb. Peter's
-question — *what then will we have?* — is the laborers'
-grumble in embryo, asked by the foreman before the vineyard
-is even reached, and the book answers it with thrones and
-then immediately tells the payroll parable, as if to say:
-here is what the wages actually look like, and here is the
-man you will be tempted to become when you see them paid.
 ## 13. The Borrowed Truck and the Tables (Matt 20:17–22:46)
 
 *Primitives: Actor — Action — Place. The entry, the audit of
@@ -1398,9 +1325,7 @@ the blows and the taunt in the dark: *Prophesy to us, you
 Christ — who is it that struck you?* Outside, by the fire,
 Peter's three denials widened their circles — a servant girl,
 another, the bystanders and the Galilean accent in his mouth —
-to the cock's crow, and the rock of chapter 16 went out and
-wept bitterly, narrated by the book that named him rock,
-without cushion. The keys and the denial are both in the
+to the cock's crow, and wept bitterly. The keys and the denial are both in the
 record. The book's doctrine of its saints is in the
 juxtaposition.
 
@@ -1410,46 +1335,36 @@ the confession nobody would accept: *I have sinned by
 betraying innocent blood* — answered by the priests with the
 coldest sentence in the book: *What is that to us? See to it
 yourself.* He threw the pieces into the temple and hanged
-himself, and the priests — scrupulous, the book says it with a
-straight face, about blood money in the treasury — bought the
+himself, and the priests, scrupulous about blood money in the
+treasury, bought the
 potter's field for strangers' graves, and the field is called
-Akeldama to this day, and the citation is carried under
-Jeremiah's name with Zechariah's text, and the Ledger keeps
-the conflation as Matthew's data, as bible2 kept it. Pilate's
+Akeldama to this day, Pilate's
 hearing ran on one answer — *You have said so* — and then
 silence through the accusations, which amazed the governor;
-and the feast's custom released Barabbas instead, at the
-crowd's election, with the governor washing his hands of the
-blood and the people's answer standing in the record with its
+and Barabbas was released instead, the governor
+washing his hands of the blood, and the people's answer standing in the record with its
 catastrophic reception history named in the Ledger, as bible2
 named it — the line is the narrative's, not the book's verdict,
 and it is not repeated here, by the lane's standing treatment.
-The mockery of the soldiers, the purple, the thorns, the reed;
-Simon of Cyrene compelled to carry the cross; Golgotha; the
-wine refused; the garments divided by lot; the sign over the
-head — *This is Jesus, the King of the Jews* — in the public
-hand; the two robbers, and the passersby wagging their heads
-with the temple saying thrown back; the chief priests' last
-taunt, the book's most terrible irony, true in every word but
+The soldiers' mockery — purple, thorns, reed; Simon of
+Cyrene compelled to carry the cross; Golgotha; the sign over
+the head — *This is Jesus, the King of the Jews* — in the public
+hand; the two robbers, and the passersby wagging their
+heads; the chief priests' last taunt, true in every word but
 the meaning: *He saved others; he cannot save himself.* The
 darkness from noon. The cry in Aramaic, *Eli, Eli, lema
 sabachthani* — the psalm of the forsaken, quoted at the point
 of forsakenness — and the second cry, and the yielding of the
 spirit. And the veil of the temple torn in two, top to bottom;
 the earth shaking; the rocks splitting; the tombs opened; and
-the centurion on duty — the second Roman officer in the book,
-at the other end of the story — making the confession the
-first one had approached by faith: *Truly this was the Son of
+the centurion on duty making the confession: *Truly this was the Son of
 God.* The women watched from a distance — Mary Magdalene,
 Mary the mother of James and Joseph, the mother of Zebedee's
-sons — the witnesses named, as the book names its witnesses,
-when the men were scattered. Joseph of Arimathea, a rich man
-and a disciple, asked for the body and laid it in his own new
-tomb and rolled the stone; the council sealed the stone and
-set a guard, on the strength of their memory of his words —
-*after three days I will rise* — the custodians, alone in the
-book, taking the prediction literally enough to post a watch
-on it.
+sons Joseph of Arimathea, a rich man
+and a disciple, laid the body in his own new tomb and rolled
+the stone; the council sealed it and set a guard — the
+custodians, alone in the book, taking *after three days I
+will rise* literally enough to post a watch on it.
 
 The watch was posted on the wrong morning. At dawn on the
 first day of the week the two Marys came to see the tomb, and
