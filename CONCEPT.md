@@ -68,3 +68,22 @@ parallel edition, Matthew pilot first."
   data in the Ledger, not harmonized away in the retelling.
 - Release + full-text publication only on the edition's
   completion, per the program's rule.
+
+## Length correction (Dec 21, 2026)
+
+**Robert (main chat, Dec 21, 2026 ~06:56 EST, verbatim):
+"retelling make it all about half as long please"** — the
+per-story target halves: from the plan's 1,500–3,000 words
+per story to roughly **750–1,500 words per story** (edition
+total roughly ~250k–500k words). This correction supersedes
+the length figures in the approved plan above and in
+BUILDER-PROMPT.md; everything else about the approved form
+stands (per-story granularity, primitives on the face, NNT
+as moral physics, the Ledger appendix, the parallel edition).
+Matthew was set to the halved band as part of production:
+the pilot's proof-length stories (~400–900 words) were
+brought up into the band rather than expanded to the
+original full length (a full-length expansion was briefly
+built and reported before the correction crossed with it —
+preserved in git history at `8e49bf17`; the standing text is
+the halved-band setting).
