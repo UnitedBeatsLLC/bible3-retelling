@@ -1,0 +1,70 @@
+# CONCEPT — The Holiest Bible 3: The Modernized Retelling
+
+## Governing definition (Robert, Dec 21, 2026 ~06:23 EST, verbatim)
+
+"bible3 = bible2.5 * nnt (modernized retelling of each story
+using same primitives applied to modern characters,
+circumstances, and themes, mixing in lessons and rules from
+NNT, maybe a little more extreme and modern and intense and
+dramatic)."
+
+Corrected intensity ladder (Robert, Dec 21, 2026 ~06:39 EST,
+verbatim): "no idont want them multiplied again, bible2.5 =
+1000x bible3= 10x more (slightly more) bible4 = 1million x
+more (a LOT more)" — bible2.5 = 1000×; this work = 10× more
+than bible2.5 ("slightly more"). Multipliers are intensity
+language per Robert's standing rule, not literal specs.
+
+## The approved plan (Robert, Dec 21, 2026 ~06:43 EST)
+
+"Approve the plan as recommended — per-story, build now,
+parallel edition, Matthew pilot first."
+
+1. **Form.** One file per book, built as a sequence of story
+   retellings. Each story is a self-contained modern narrative:
+   the source story's events retold with modern characters in
+   modern circumstances carrying the same themes. The
+   primitives drive the mapping visibly — each story carries
+   its primitive skeleton (the reduction's Actors, Actions,
+   Relations, States) on its face. The NNT layer is mixed in
+   as the stories' moral physics: the commandments and ranked
+   sins operate inside the narration. The former 7-section
+   apparatus is demoted to a compact **Ledger** appendix per
+   book (tier map; the sin rows and commandment feeds the
+   stories actually used).
+2. **Granularity: per story.** 328 retellings across the 66
+   books, on bible2's unit/story structure. Estimated total
+   ~500k–1M words at full build.
+3. **Inputs.** bible2 (complete — the reductions and closes,
+   the primitives' carrier) + the pinned NNT apparatus (B1,
+   christocentric-wisdom-framework `440c654`: hierarchy,
+   30 commandments, 18 severity-ranked sins) + bible2.5's
+   recorded register spec. Built NOW, not after bible2.5 —
+   with the trade-off on the record: the retelling derives
+   from bible2-as-built read at the 2.5 register, not from a
+   future bible2.5-as-built; a re-base would be a separate
+   scope if Robert ever orders one.
+4. **Parallel edition.** The first bible3 (closes + apparatus)
+   stands untouched — repo, release, publication, text. This
+   repo is the second edition, under the approved working name
+   *The Holiest Bible 3: The Modernized Retelling*.
+5. **Pilot: Matthew first.** One book file + its Ledger, then
+   STOP for Robert's judgment before mass production. Judged
+   on: reads as modern stories, not summaries; primitives
+   visibly driving; NNT rules woven in, not appended; the
+   register landing without falsifying the source stories'
+   events or their kept disagreements.
+
+## Guardrails
+
+- Labeled on its face as a modernized retelling — never
+  scripture, never a fidelity translation.
+- Nothing already built is edited by this work (bible2's text,
+  the first bible3's text — both untouched).
+- Apparatus honesty: the apparatus's silent books (Numbers,
+  Colossians) stay silent in their Ledgers — no rule invented
+  where the apparatus gives none.
+- The source stories' disagreements and tensions are kept as
+  data in the Ledger, not harmonized away in the retelling.
+- Release + full-text publication only on the edition's
+  completion, per the program's rule.
