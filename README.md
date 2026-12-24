@@ -62,5 +62,15 @@ per Robert's standing multiplier rule.
   Modernized Retelling*) and full-text publication only when
   the edition completes — never ahead of completion.
 
+## Standalone pieces
+
+- **The Lord's Prayer — A Set of Four** —
+  `the-lords-prayer-set.md` (filed Dec 24, 2026, Christmas
+  Eve): four versions of the prayer (Matthew 6:9–13;
+  Luke 11:2–4) kept as one set, verbatim — V1 modern
+  plainspoken (Bobbi draft from Robert's opener), V2 modern
+  (Robert's own words, polished), V3 closer wording tracking
+  the traditional text, V4 bible3 intensity.
+
 See `CONCEPT.md` for the approved plan in full and
 `BUILDER-PROMPT.md` for the production rules.
