@@ -19,7 +19,7 @@ with modern characters in modern circumstances and modern
 themes, and the New New Testament's lessons and rules
 operating inside the stories as their moral physics.
 
-## Status: IN PRODUCTION — currently paused
+## Status: IN PRODUCTION — Matthew and Mark complete
 
 - **Plan approved** by Robert as recommended (Dec 21, 2026):
   per-story granularity (328 retellings across the 66 books,
@@ -32,11 +32,16 @@ operating inside the stories as their moral physics.
   standard (minor stories ~400–800 words; major stories up
   to ~750–1,500; condensation governs — nothing load-bearing
   is cut to hit a number), plus the book's Ledger appendix.
-- **Next: Mark** (book 2), in rotation with the Quran.
-- **The rotation is authorized but currently paused** —
-  production resumes on Robert's word (his cycle-allocation
-  call), documented here as awaiting his word, not as
-  abandoned.
+- **Mark is complete** (Dec 29, 2026): `books/02-mark.md` —
+  17 story retellings + the Mark Ledger (10,704 words).
+  Mark's stories land shorter than Matthew's: his source
+  Gospel is itself the condensed one, and the program's
+  condensation rule governs over the length bands.
+- **Next: Luke** (book 3), in rotation with the Quran
+  (Surah 2 next in that line).
+- **The rotation was restarted Dec 29, 2026** on main's
+  approval under Robert's approve-if-you-agree instruction,
+  under the Dec 21, 2026 mass-production authorization.
 - Release (GitHub Release as *The Holiest Bible 3: The
   Modernized Retelling*) and full-text publication only when
   the edition completes — never ahead of completion.
